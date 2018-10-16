@@ -1,7 +1,7 @@
 Installation page of git-test.
 
 # Getting started
-Here's how to get started. For alternatives methods go here.
+Here's how to get started. For alternatives methods go [[Home]].
 # Contribute
 For contributions see the Contributing guide.
 # Alternative methods
